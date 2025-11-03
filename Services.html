@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mea+Culpa&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        body{
+        background-color: #4b2e05;
+        height: 120vh;
+    }
+    .page{
+        padding: 0px;
+        margin: 0px;
+        color: white; 
+        background-color: #4b2e05;
+    }
+    .top{
+        display: flex;
+        flex-direction: row; 
+        justify-content:space-between ;
+        align-items: center; 
+    }
+    .list{
+        list-style-type: none;
+        display: flex;
+        flex-direction: row;
+        text-indent: 200px;
+        
+    }
+    .list a{
+        
+        text-decoration: none; 
+        font-size: large;
+        color: rgb(255, 255, 255);
+        font-size: bold;
+        
+    }
+    
+    h1{
+
+        display: inline-block;
+        font-family: "Permanent Marker", cursive;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 40px;
+        margin: 10px;
+        margin-top: 15px;
+        margin-left: 15px;
+    }
+    .service{
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 1000;
+        font-style: italic;
+        font-size: 60px;
+        color: #d4a373;margin-left: 580px;
+        box-shadow: #d4a373 ;
+    }
+    .menus,.Online,.book{
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 900;
+        font-style: italic;
+        font-size: 40px;
+        color: #d4a373;
+        margin-left: 50px;
+  }
+  
+  .maincard{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  .cardlink{
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+  .card1,.card2,.card3{
+    
+    height: 400px;
+    width: 300px;
+    border: 2px solid;
+    text-align: center;
+    border-radius: 20px 20px;
+    
+  }
+  
+.card1 .img1,.card2 .img2,.card3 .img3{
+    height: 200px;
+    width: 200px;
+    
+} 
+.card1 .coffee,.card2 .dessert,.card3 .spl{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: x-large;
+}
+
+  
+
+.card1:hover,.card2:hover,.card3:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px;
+    border-color: rgba(255, 215, 0, 0.4);
+    transform: translateY(-10px) scale(1.05);
+
+}
+.orders {
+    position: relative;
+    font-size: large;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    top: 50px;
+}
+.images{
+    
+    display: flex;
+    flex-direction: row;
+    height: 250px;
+    width: 300px;
+    margin-left: 160px;
+    
+}
+.p5{
+    margin-left: 50px;
+    text-align: center;
+}
+.booking{
+    position: relative;
+    top: 90px;
+}
+.bookp{
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 50px;
+    
+}
+.footer-slider{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    margin-top: 50px;
+    top: 80px;
+    margin-left: 490px;
+    bottom: 10px;
+}
+.slide-container{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    animation: fade 8s infinite;
+
+}
+.slide-container img{
+    position: absolute;
+    
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    opacity: 0;
+    animation: fadeanimation 8s infinite;
+}
+.slide-container img:nth-child(1){
+    animation-delay: 0s;
+
+}
+.slide-container img:nth-child(2){
+    animation-delay: 4s;
+
+}
+.slide-container img:nth-child(3){
+    animation-delay: 8s;
+
+}
+@keyframes fadeanimation{
+    0%{opacity: 0;}
+    10%{opacity: 1;}
+    30%{opacity: 1;}
+    40%{opacity: 0;}
+    100%{opacity: 0;}
+}
+</style>
+</head>
+<body>
+    <div>
+        <div class="page">
+        <div class="top">
+            
+            <h1>The Brown Brew☕</h1>
+            <nav class="topnav">
+                <ul class="list">
+                <li><a href="index1.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="Services.html">Service</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div>
+            <h2 class="service">Our services</h2> 
+
+        </div>
+         
+        <div class="menus">
+            <h2>Menu:</h2>
+        </div>
+        <div class="maincard">
+            <a href="menu.html" class="cardlink">
+                <div class="card1"> 
+                <h3 class="coffee">coffees</h3>
+                <img class="img1" src="asset/image/service coffe-1.jpg" >
+                <p class="p1">Rich espresso  with steamed milk and foam.</p>
+            </div></a>
+            <a href="dessert.html" class="cardlink">
+                <div class="card2">
+                <h3 class="dessert">Desserts</h3>
+                <img class="img2" src="asset/image/service coffe-2.jpg">
+                <p>Warm rich chocolate cakes with a molten center-a perfect treat.</p>
+            </div></a>
+            <a href="spl.html" class="cardlink">
+            <div class="card3">
+                <h3 class="spl">Specials</h3>
+                <img class="img3" src="asset/image/service coffe-3.webp">
+                <p>Aromatic espresso with creamy foam and hint of cinnamon-our signature blend!</p>
+            </div>
+            </a>
+        </div>
+        
+        <div class="orders">
+            <h2 class="Online">Online Order:</h2>
+            <p class="p5">Order your favourite item .</p>
+            <p class="p5">just click it and sip it</p>
+            <div class="images">
+            <img class="img4" src="asset/image/swiggy.png">
+            <img class="gif" src="asset/image/delievery boy.png">
+            <img class="img5" src="asset/image/zomato.png"></div>
+        </div>
+       
+        <div class="booking">
+            <h2 class="book">Book your table now</h2>
+            <p class="bookp">To ensure you have a table waiting for you, please make a reservation. You can book a table for parties of up to 8 people through our online booking tool. For larger parties, special events, or catering inquiries, please contact us directly by phone or email. <br>
+            Book online: Click the link below to view availability and reserve your table instantly.<br>
+             </p>
+        </div>
+        <section class="footer-slider">
+            <div class="slide-container">
+                <img  src="asset/image/booking img1.jpg">
+                <img  src="asset/image/booking img2.jpg">
+                <img  src="asset/image/booking img3.jpg">
+                <img  src="asset/image/booking img4.jpg">
+            </div>
+        </section>
+        
+        </div>
+        
+</body>
+</html>

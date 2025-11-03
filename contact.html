@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mea+Culpa&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+     body{
+        background-color: #4b2e05;
+        height: 110vh;
+    }
+    .page{
+        padding: 0px;
+        margin: 0px;
+        color: white; 
+        background-color: #4b2e05;
+    }
+    .top{
+        display: flex;
+        flex-direction: row; 
+        justify-content:space-between ;
+        align-items: center;
+        
+        
+        
+        
+
+        
+    }
+    .list{
+        list-style-type: none;
+        display: flex;
+        flex-direction: row;
+        text-indent: 200px;
+        
+    }
+    .list a{
+        
+        text-decoration: none; 
+        font-size: large;
+        color: rgb(255, 255, 255);
+        font-size: bold;
+        
+    }
+    
+    h1{
+
+        
+        font-family: "Permanent Marker", cursive;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 40px;
+        margin: 10px;
+        margin-top: 15px;
+        margin-left: 15px;
+    }
+    .contact{
+        margin-left: 40px;
+        text-align: center;
+    }
+    .contact h2{
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 900;
+        font-style: italic;
+        font-size: 60px;
+        color: #d4a373;
+        margin-bottom: 0px;
+    }
+    .contact p{
+        font-size: larger;
+    }
+    .contact form{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        top: 50px;
+        
+        
+    }
+.contact-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  
+}
+
+.cf table{
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    width: 400px;
+    
+}
+.cf td{
+    padding: 12px;
+    vertical-align: middle;
+    font-weight: bold;
+    color: #fbe9e7;
+}
+.cf input,.cf text{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff8e1;
+    box-sizing: border-box;
+    font-size: 14px;
+
+}
+.cf input :focus,.cf text:focus{
+    outline: none;
+    border: 2px solid #d4a373;
+    box-shadow: 0 0 6px #d4a373;
+    
+}
+.cf button{
+    
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #d4a373;
+    
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    
+
+}
+.cf button a{
+    text-decoration: none;
+    color:  #3e2723;;
+}
+.cf button:hover{
+    background-color: #ebdddc;
+    color: #fff;
+    transform: scale(1.2);
+}
+.map{
+    position: relative;
+    bottom: 150px;
+    left: 550px;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="top">
+            
+            <h1>The Brown Brew☕</h1>
+            <nav class="topnav">
+                <ul class="list">
+                <li><a href="index1.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="Services.html">Service</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="contact">
+        <h2>Contact us</h2>
+        <p>For online orders and special reservations</p>
+        </div>
+        <div class="contact form">
+            <form class="cf">
+                <table >
+                    <tr>
+                        <td><label>Name</label></td>
+                        <td><input type="text" placeholder="Full Name" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Email</label></td>
+                        <td><input type="email" placeholder="enter mail-id" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Address</label></td>
+                        <td><input type="textarea" placeholder="enter your address" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>phone</label></td>
+                        <td><input type="tel" placeholder="ph no" required></td>
+                    </tr>
+                    <tr>
+                        <td><button><a href="thank.html">submit</a></button></td>
+                    </tr>
+                    
+                </table>
+            </form>
+        <div class="map"> <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62791.568444484314!2d77.89924424863283!3d10.383953900000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00ab2fdb089f2f%3A0x6e7bce77ae383ab!2sKaapi%20%26%20Recharge%20Dindigul!5e0!3m2!1sen!2sin!4v1762143344917!5m2!1sen!2sin" width="200" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>   
+    </div>
+</body>
+</html>

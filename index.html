@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My business website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mea+Culpa&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<style>
+    body{
+        
+        height: 110vh;
+        width : 800px;
+        background-image: url(asset/image/bg\ img9.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: #4b2e05;
+    }
+    .page{
+        padding: 0px;
+        margin: 0px;
+        color: rgb(255, 255, 255);
+        
+    }
+    .top{
+        display: flex;
+        flex-direction: row; 
+        justify-content:space-between ;
+        align-items: center;
+        position: fixed;
+
+        
+    }
+    .list{
+        list-style-type: none;
+        display: flex;
+        flex-direction: row;
+        text-indent: 200px;
+        
+    }
+    .list a{
+        
+        text-decoration: none; 
+        font-size: large;
+        color: rgb(255, 255, 255);
+        font-size: bold;
+        
+    }
+    
+    h1{
+        display: inline-block;
+        font-family: "Permanent Marker", cursive;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 40px;
+        margin: 10px;
+        margin-top: 15px;
+        margin-left: 15px;
+        
+        
+        
+    }
+    .mid {
+        margin: 0px;
+        position: relative;
+        margin-left: 25px;
+        color: rgb(172, 180, 73)
+        
+    }
+    .mid .p1{
+        position: absolute;
+        top: 250px;
+        font-family: "Mea Culpa", cursive;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 30px;
+    }
+    .mid .p2{
+        position: absolute;
+        top: 300px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 35px;
+    }
+    .mid button{
+        position: absolute;
+        height: 40px;
+        width: 150px;
+        border: none;
+        color: #2b1b0e;
+        background-color: #d4a373;
+        padding: 12px 28px;
+        border-radius: 30px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+        top: 550px;
+
+    }
+    button:hover{
+        background-color: #ebdddc;
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(225, 75, 43, 0.5);
+
+    }
+    button a{
+        
+    text-decoration: none;
+    color:  #3e2723;;
+
+    }
+    .foot{
+        position: relative;
+        top: 650px;
+        left: 650px;
+        
+        
+        
+        
+    }
+    .foot a{
+        color: #4b2e05;
+        font-size: 35px;
+        margin: 0 10px;
+        text-shadow: 0 0 15px rgba(225, 230, 180, 0.4);
+        transition: 0.3s;
+    }
+    .foot a:hover{
+        text-shadow: 0 0 15px rgba(225, 215, 160, 0.9);
+        transform: scale(1.2);
+    }
+    
+    
+
+</style>
+<body>
+    <div class="page">
+        <div class="top">
+            
+            <h1>The Brown Brew☕</h1>
+            <nav class="topnav">
+                <ul class="list">
+                <li><a href="index1.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="Services.html">Service</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>    
+        
+    <div class="mid">
+            <p class="p1">Start your day with fresh coffee</p>
+            <p class="p2">Welcome to our coffee paradise <br>where every beans tells a story and sparks joy.</p>
+            <button><b><a href="menu.html">Order Now</a></b></button>
+        </div>
+        <div class="foot">
+            <footer>
+                <a href="#"><i class="fa-brands fa-square-instagram"></i></a>&nbsp;
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>&nbsp;
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>&nbsp;
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
